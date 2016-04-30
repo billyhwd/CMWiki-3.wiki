@@ -1,11 +1,9 @@
 Welcome to the CMWiki-3 wiki!
-- 先畫心智圖
 - 先做完再統整
 - 一個病機，一個issue，一個label，黃色
- - 用CMTheory-2內容當病機的reference
 - 一個症狀或徵象，一個issue，一個label，紅色
 - 症狀和病機互相關聯
-- "因"的病機為"果"的label和內文子項
+- "因"的病機為"果"的label和內文子項，若無法分辨因果，則通通+起來，待以後再分析
 - 一個藥物或藥對或方劑或治療方法，一個issue，一個label，綠色
  - 需標明劑量
  - 藥物或藥對為方劑的label
